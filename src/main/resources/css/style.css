@@ -1,0 +1,94 @@
+/* --- 整體與容器設定 --- */
+.root {
+    -fx-background-color: #ECEFF1;
+    -fx-font-family: "Microsoft JhengHei", "Segoe UI", sans-serif;
+}
+
+/* 左側控制面板 */
+.left-panel {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #CFD8DC;
+    -fx-border-width: 0 1 0 0;
+    -fx-padding: 15;
+}
+
+/* --- 文字顯示區 --- */
+.label {
+    -fx-text-fill: #455A64;
+    -fx-font-weight: bold;
+}
+
+/* 飲料名稱：大字粗體 */
+.drink-name {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #263238;
+}
+
+/* 飲料說明：小字淺灰 */
+.drink-desc {
+    -fx-font-size: 12px;
+    -fx-font-weight: normal;
+    -fx-text-fill: #607D8B;
+}
+
+/* 飲料價格 */
+.drink-price {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #37474F;
+}
+
+.text-area {
+    -fx-font-size: 13px;
+    -fx-control-inner-background: #FAFAFA;
+    -fx-border-color: #B0BEC5;
+    -fx-border-radius: 4;
+}
+
+/* 總金額欄位強調 */
+.sum-display {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #D32F2F;
+    -fx-background-color: #FFEBEE;
+    -fx-border-color: #FFCDD2;
+    -fx-alignment: center-right;
+}
+
+/* --- 按鈕基礎樣式 --- */
+.button {
+    -fx-cursor: hand;
+    -fx-background-radius: 5;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+/* 結帳按鈕：綠色 */
+.btn-primary {
+    -fx-background-color: #4CAF50;
+    -fx-font-size: 15px;
+    -fx-padding: 8 16;
+}
+.btn-primary:hover { -fx-background-color: #45A049; }
+.btn-primary:pressed { -fx-background-color: #388E3C; }
+
+/* 清除與刪除按鈕：灰色 */
+.btn-secondary {
+    -fx-background-color: #78909C;
+}
+.btn-secondary:hover { -fx-background-color: #607D8B; }
+
+/* 加入按鈕：藍色 */
+.btn-qty {
+    -fx-background-color: #0288D1;
+    -fx-min-width: 75;
+    -fx-padding: 6 12;
+}
+.btn-qty:hover { -fx-background-color: #03A9F4; }
+
+/* --- 核取方塊 --- */
+.check-box {
+    -fx-text-fill: #37474F;
+    -fx-padding: 2 0;
+}
