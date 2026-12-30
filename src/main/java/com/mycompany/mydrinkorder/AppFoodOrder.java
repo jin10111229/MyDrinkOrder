@@ -82,11 +82,11 @@ public class AppFoodOrder extends Application {
 
             btnAdd.setOnAction(e -> {
                 OrderItem item = new OrderItem(
-                    d,
-                    cboSugar.getValue(),
-                    cboIce.getValue(),
-                    chkPearl.isSelected(),
-                    chkCoconut.isSelected()
+                        d,
+                        cboSugar.getValue(),
+                        cboIce.getValue(),
+                        chkPearl.isSelected(),
+                        chkCoconut.isSelected()
                 );
                 cart.add(item);
                 updateTotal();
@@ -173,14 +173,14 @@ public class AppFoodOrder extends Application {
         titleBox.setAlignment(Pos.CENTER_LEFT);
 
         leftPanel.getChildren().addAll(
-            titleBox, listView, editBox,
-            new Separator(),
-            new Label("客製化選項（加入或修改用）:"), sugarIceBox,
-            chkPearl, chkCoconut,
-            new Separator(),
-            chkTakeout, chkDiscount,
-            new Label("總金額:"), displaySum,
-            btnCheckout, btnClear
+                titleBox, listView, editBox,
+                new Separator(),
+                new Label("客製化選項（加入或修改用）:"), sugarIceBox,
+                chkPearl, chkCoconut,
+                new Separator(),
+                chkTakeout, chkDiscount,
+                new Label("總金額:"), displaySum,
+                btnCheckout, btnClear
         );
 
         HBox root = new HBox(10, leftPanel, grid);
@@ -209,11 +209,11 @@ public class AppFoodOrder extends Application {
         }
         OrderItem oldItem = cart.get(idx);
         OrderItem updated = new OrderItem(
-            oldItem.getDrink(),
-            cboSugar.getValue(),
-            cboIce.getValue(),
-            chkPearl.isSelected(),
-            chkCoconut.isSelected()
+                oldItem.getDrink(),
+                cboSugar.getValue(),
+                cboIce.getValue(),
+                chkPearl.isSelected(),
+                chkCoconut.isSelected()
         );
         cart.set(idx, updated);
         updateTotal();
